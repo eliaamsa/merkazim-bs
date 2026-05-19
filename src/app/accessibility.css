@@ -1,0 +1,22 @@
+/*
+  Global Accessibility Styles
+  Added to support the AccessibilityWidget
+*/
+.high-contrast {
+  --background: #000000 !important;
+  --foreground: #FFFFFF !important;
+  --primary: #FFD700 !important; /* Gold for high contrast */
+  --primary-foreground: #000000 !important;
+  --border: #FFFFFF !important;
+  --input: #FFFFFF !important;
+  --muted: #333333 !important;
+  --muted-foreground: #CCCCCC !important;
+  --neutral-50: #000000 !important;
+  --neutral-100: #111111 !important;
+  --neutral-200: #222222 !important;
+}
+
+.no-animations * {
+  animation: none !important;
+  transition: none !important;
+}
